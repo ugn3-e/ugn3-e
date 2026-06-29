@@ -19,8 +19,8 @@
   * 역할: Orange3를 활용한 데이터 분석 및 머신러닝 AI 모델 설계
 * **야구 예매 시뮬레이션 프로그램**
   * 역할: Java Swing을 이용한 GUI 구현 및 MySQL 데이터 연동 
-* **2D 콘텐츠 프로그래밍 게임 개발**
-  * 역할: Unity 2D 기반 게임 로직 기획 및 C# 프로그래밍 구현
+* **2D 자바 게임 개발**
+  * 역할: Eclipse에서 Java Swing을 이용한 GUI 구현, 2D 기반 게임 로직 기획 및 Java 프로그래밍 구현
 
 ### 📫 Contact Me
 * Email: sej20080257@gmail.com
