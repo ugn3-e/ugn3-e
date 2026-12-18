@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Eugene Song
+## Hi 👋 I'm Eugene Song
 
 저는 서울여자대학교 디지털미디어학과 (소프트웨어융합학과)에 재학 중인 송유진입니다.
 
@@ -18,5 +18,5 @@
 * **2D 자바 게임 개발**
   * 역할: Eclipse에서 Java Swing을 이용한 GUI 구현, 2D 기반 게임 로직 기획 및 Java 프로그래밍 구현
 
-### 📫 Contact Me
+### 📫 Contact
 * Email: sej20080257@gmail.com
